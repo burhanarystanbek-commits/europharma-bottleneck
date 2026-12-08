@@ -1,0 +1,5 @@
+hypothesis,H0,test,statistic,p_value,effect,decision
+H0-1,in-stock share hub = regional,chi-square,0.343,0.5580096808951347,hub 55.2% vs regional 55.7% (+0.4 p.p.),H0 not rejected
+H0-1 (per product),mean of (regional share - hub share) = 0,paired t-test,0.293,0.7696556751705916,mean difference +0.3 p.p. over 149 products,H0 not rejected
+H0-2,in-stock share cheap = above 1 MRP,chi-square,0.299,0.5842695957248427,cheap 55.6% vs above 55.1%,H0 not rejected
+H0-3,mean(regional price - Almaty price) = 0,paired t-test,-2.45,0.015479986604814613,"regional is -170 ₸ on average (-1.6%), 144 products",H0 rejected

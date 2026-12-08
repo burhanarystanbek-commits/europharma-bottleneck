@@ -1,0 +1,8 @@
+step,rows_before,rows_after,why
+drop exact duplicates,13236,13236,same row written twice
+keep first scrape of each product-city page,13236,13236,a page is one observation
+drop pages with no product,13236,13236,page did not show a product
+expand to product x pharmacy grid,13236,22546,unlisted pharmacy = 0 units
+keep rows with no price (item not offered in city),22546,22546,"price left empty; row still counts for H0-1/H0-2, skipped in H0-3"
+drop products with no price in any city,22546,22415,cannot be put in a price band
+drop impossible prices,22415,22415,"price <= 0 or > 500,000 ₸"
